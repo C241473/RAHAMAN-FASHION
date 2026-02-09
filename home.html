@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahaman Fashion - Chagalnaiya</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <style>
+        /* Reset & base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fdf6f0;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+        header {
+            background-color: #c2185b;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+        header p {
+            font-size: 1.1rem;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #e91e63;
+            padding: 10px 0;
+        }
+        nav a {
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffeb3b;
+        }
+
+        /* Hero Section */
+        .hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: url('image1.jpg') center/cover no-repeat;
+    color: white;
+    position: relative;
+      }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top:0; left:0;
+            width:100%; height:100%;
+            background-color: rgba(0,0,0,0.4);
+            z-index:1;
+        }
+        .hero-content {
+            position: relative;
+            z-index:2;
+        }
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        .hero button {
+            background: #ffeb3b;
+            color: #c2185b;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .hero button:hover {
+            background: #fdd835;
+        }
+
+        /* Products Section */
+        .products {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .products h3 {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #c2185b;
+        }
+        .product-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        .product-item {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .product-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .product-item img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        .product-item h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        .product-item p {
+            font-size: 1rem;
+            color: #555;
+        }
+
+        /* Location & Contact */
+        .location {
+            background: #f8bbd0;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .location h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #c2185b;
+        }
+        .location p {
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #c2185b;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        @media (max-width:768px){
+            .product-list {
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Rahaman Fashion</h1>
+        <p>Fixed Price Showroom - Chagalnaiya</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#products">Products</a>
+        <a href="#location">Location</a>
+        <a href="#location">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Beautiful Sarees & 3PC Collections</h2>
+            <p>Fixed price, premium quality, available now in Chagalnaiya.</p>
+            <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h3>Our Popular Products</h3>
+        <div class="product-list">
+            <div class="product-item">
+                <img src="saree1.jpg" alt="Saree 1">
+                <h4>Elegant Saree</h4>
+                <p>Price: ৳1500</p>
+            </div>
+            <div class="product-item">
+                <img src="3pc1.jpg" alt="3PC Suit 1">
+                <h4>3PC Suit</h4>
+                <p>Price: ৳2200</p>
+            </div>
+            <div class="product-item">
+                <img src="saree2.jpg" alt="Saree 2">
+                <h4>Designer Saree</h4>
+                <p>Price: ৳1800</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <h3>Visit Our Showroom</h3>
+        <p>Chagalnaiya, Rahaman Fashion, Fixed Price Showroom</p>
+        <p>Contact: +880 1234 567890</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Rahaman Fashion. All rights reserved.
+    </footer>
+
+</body>
+</html>
